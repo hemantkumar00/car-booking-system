@@ -48,6 +48,7 @@ public class Store extends BaseModel {
         return priceStrategy;
     }
 
+    // Setter injection for PriceStrategy
     public void setPriceStrategy(PriceStrategy priceStrategy) {
         this.priceStrategy = priceStrategy;
     }
